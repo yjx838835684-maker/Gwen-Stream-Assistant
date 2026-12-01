@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "devices": [],
+  "global": {
+    "watch": {
+      "logPath": "auto",
+      "pollMs": 600,
+      "startDebounceMs": 1000,
+      "stopDebounceMs": 2000,
+      "processName": "sunshine",
+      "clientPorts": [ 48010 ]
+    },
+    "engine": {
+      "autoStart": true,
+      "bridgeEnabled": true,
+      "fallbackToClosestMode": true
+    }
+  }
+}
