@@ -1,0 +1,28 @@
+# 构建产物
+build/out/
+build/patch/
+build/_pre-v12/
+build/_wv2test/
+dist/
+*.exe
+*.msi
+*.zip
+*.7z
+
+# 截图/临时文件
+build/*.png
+build/*.log
+
+# 开发用数据目录（含本机配置）
+devdata/
+
+# 附带的大型第三方安装包只放进 Release，不进仓库
+vendor/*.msi
+
+# 常规
+*.log
+*.tmp
+**/bin/
+**/obj/
+.vs/
+.vscode/
