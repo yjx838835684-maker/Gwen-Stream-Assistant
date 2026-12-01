@@ -1,8 +1,8 @@
 ﻿# Launch the built UI, capture its window to a PNG, then close it.
 # Used to check the visual result without a human in the loop. ASCII only.
 param(
-    [string]$Exe = 'G:\DeepssekWork\Gwen\build\out\Gwen的串流助手.exe',
-    [string]$Out = 'G:\DeepssekWork\Gwen\build\ui-check.png',
+    [string]$Exe = Join-Path $PSScriptRoot 'out\Gwen的串流助手.exe',
+    [string]$Out = Join-Path $PSScriptRoot 'ui-check.png',
     [int]$WaitSeconds = 5,
     [switch]$KeepOpen
 )
