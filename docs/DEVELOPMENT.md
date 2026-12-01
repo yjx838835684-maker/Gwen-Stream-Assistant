@@ -1,4 +1,4 @@
-# 开发文档（技术细节）
+﻿# 开发文档（技术细节）
 
 > 面向开发者与二次开发。普通用户请先看 [README](../README.md)。
 
@@ -48,7 +48,7 @@ powershell -ExecutionPolicy Bypass -File build\build-ui.ps1
 powershell -ExecutionPolicy Bypass -File build\build-setup.ps1
 
 # 引擎自测（用 devdata 当数据目录，不碰真配置）
-$env:GWEN_DATA = 'G:\DeepssekWork\Gwen\devdata'
+$env:GWEN_DATA = Join-Path $PWD 'devdata'   # 或任意临时目录
 powershell -ExecutionPolicy Bypass -File src\engine\Gwen.Engine.ps1 -Action Status -Json
 
 # 端到端自动化测试：假 Sunshine 日志驱动 Begin/End，并计时
