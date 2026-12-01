@@ -12,6 +12,6 @@ exit /b
 :run
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0install\Fix-Pairing-Cert.ps1"
 echo.
-echo 完成。请到手机上把本机（Bedeva）从 Moonlight 里删除，再重新添加、重新配对。
+echo 完成。请到手机上把本机从 Moonlight 里删除，再重新添加、重新配对。
 echo.
 pause
