@@ -1,10 +1,10 @@
-# Dev-only measurement: drive the engine through a fake Sunshine log and report
+﻿# Dev-only measurement: drive the engine through a fake Sunshine log and report
 # how fast the layout switches and restores. ASCII only.
 param([switch]$KeepRunning)
 
 $ErrorActionPreference = 'Continue'
-$eng = 'G:\DeepssekWork\Gwen\src\engine'
-$dev = 'G:\DeepssekWork\Gwen\devdata'
+$eng = Join-Path (Split-Path -Parent $PSScriptRoot) 'src\engine'
+$dev = Join-Path (Split-Path -Parent $PSScriptRoot) 'devdata'
 $env:GWEN_DATA = $dev
 $env:GWEN_MUTEX = 'GwenEngineMutexDev'   # run beside the installed watcher
 $state = Join-Path $dev 'state'
