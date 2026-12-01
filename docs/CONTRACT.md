@@ -1,4 +1,4 @@
-# Gwen 画面助手 — 内部接口约定（UI ↔ 引擎）
+﻿# Gwen 画面助手 — 内部接口约定（UI ↔ 引擎）
 
 本文件是 UI 与引擎之间唯一的契约。两边都按它实现，互不改对方的文件。
 
@@ -15,7 +15,7 @@
 | 引擎状态快照（UI 轮询这个） | `C:\ProgramData\Gwen\state\status.json` |
 | 日志 | `C:\ProgramData\Gwen\state\engine.log`、`watcher.log` |
 
-开发期根目录：`G:\DeepssekWork\Gwen\`，`src\engine\`、`src\ui\`、`build\`、`assets\`。
+仓库根目录：`src\engine\`、`src\ui\`、`build\`、`assets\`。
 
 ## config.json
 
